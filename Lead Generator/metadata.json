@@ -1,0 +1,7 @@
+{
+  "name": "Lead Generator",
+  "description": "A high-performance lead generation and company discovery tool powered by Gemini Search Grounding. Find companies by location, industry, and technology stack with verified CEO details and LinkedIn profiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
